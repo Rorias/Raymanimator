@@ -46,11 +46,14 @@ public sealed class InputManager
         MoveCameraUp,
         MoveCameraRight,
         MoveCameraDown,
+        UndoOperation,
+        RedoOperation,
         LeftMenu,
         UpMenu,
         RightMenu,
         DownMenu,
         MultiSelect,
+        SplitSelect,
         HideUI,
         PlayAnimation,
         Select,
@@ -119,6 +122,10 @@ public sealed class InputManager
             new Key { code = KeyCode.Mouse0, type = KeyType.Keyboard },
             new Key() { code = KeyCode.None, type = KeyType.Keyboard } }
         },
+        { InputKey.SplitSelect, new List<Key> {
+            new Key() { code = KeyCode.LeftControl, type = KeyType.Keyboard },
+            new Key() { code = KeyCode.RightControl, type = KeyType.Keyboard } }
+        },
         { InputKey.MultiSelect, new List<Key> {
             new Key() { code = KeyCode.LeftShift, type = KeyType.Keyboard },
             new Key() { code = KeyCode.RightShift, type = KeyType.Keyboard } }
@@ -162,6 +169,14 @@ public sealed class InputManager
             new Key() { code = KeyCode.DownArrow, type = KeyType.Keyboard },
             new Key() { code = KeyCode.None, type = KeyType.Keyboard },
             new Key() { code = KeyCode.JoystickButton4, type = KeyType.Controller } }
+        },
+        { InputKey.UndoOperation, new List<Key> {
+            new Key(){ code = KeyCode.Z, type = KeyType.Keyboard },
+            new Key(){ code = KeyCode.None, type = KeyType.Keyboard } }
+        },
+        { InputKey.RedoOperation, new List<Key> {
+            new Key(){ code = KeyCode.Y, type = KeyType.Keyboard },
+            new Key(){ code = KeyCode.None, type = KeyType.Keyboard } }
         },
         { InputKey.HideUI, new List<Key>
         {
@@ -224,6 +239,7 @@ public sealed class InputManager
         { InputKey.MoveCameraDown,  new KeyCode[]{ KeyCode.S, KeyCode.None } },
 
         { InputKey.Select, new KeyCode[]{ KeyCode.Mouse0, KeyCode.None } },
+        { InputKey.SplitSelect, new KeyCode[]{ KeyCode.LeftControl, KeyCode.RightControl } },
         { InputKey.MultiSelect, new KeyCode[]{ KeyCode.LeftShift, KeyCode.RightShift } },
         { InputKey.SpritePrevious, new KeyCode[]{ KeyCode.Comma, KeyCode.None } },
         { InputKey.SpriteNext, new KeyCode[]{ KeyCode.Period, KeyCode.None } },
@@ -236,6 +252,8 @@ public sealed class InputManager
         { InputKey.FramePrevious, new KeyCode[]{ KeyCode.Minus, KeyCode.None } },
         { InputKey.FrameNext, new KeyCode[]{ KeyCode.Equals, KeyCode.None } },
 
+        { InputKey.UndoOperation, new KeyCode[]{ KeyCode.Z, KeyCode.None } },
+        { InputKey.RedoOperation, new KeyCode[]{ KeyCode.Y, KeyCode.None } },
         { InputKey.HideUI, new KeyCode[]{ KeyCode.F1, KeyCode.None } },
         { InputKey.PlayAnimation, new KeyCode[]{ KeyCode.K, KeyCode.None } },
     };

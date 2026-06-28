@@ -66,7 +66,7 @@ public class ButtonPlus : Button
     private void OnGUI()
     {
         // Updates the subcomponent of the button to have the buttons name with "Text" appended
-        if (transform.GetChild(0) != null && transform.GetChild(0).GetComponent<TMPro.TMP_Text>())
+        if (transform.childCount > 0 && transform.GetChild(0) != null && transform.GetChild(0).GetComponent<TMPro.TMP_Text>())
         {
             transform.GetChild(0).gameObject.name = gameObject.name + "Text";
         }

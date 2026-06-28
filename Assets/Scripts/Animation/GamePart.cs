@@ -91,6 +91,7 @@ public class GamePart : MonoBehaviour
         doubleClickTimer = maxDoubleClickTime;
         canDoubleClick = true;
 
+
         animatorC.SetOffsetForSelectedParts();
     }
 
@@ -105,6 +106,7 @@ public class GamePart : MonoBehaviour
 
     public void SetOffset()
     {
+        ControlOperation.AddOperation(new ControlOperation.Operation(transform, transform.position.x, transform.position.y));
         xDifference = mainCam.ScreenToWorldPoint(Input.mousePosition).x - transform.position.x;
         yDifference = mainCam.ScreenToWorldPoint(Input.mousePosition).y - transform.position.y;
     }

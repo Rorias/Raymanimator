@@ -43,6 +43,8 @@ public partial class AnimatorController : Raymanimator
     [Space]
     public Slider frameSelectSlider;
     public Slider partSelectSlider;
+    [Space]
+    public FramePreviewController framePreviewController;
 
     private List<GamePart> gameParts = new List<GamePart>();
     private List<SpriteRenderer> previousGhostParts = new List<SpriteRenderer>();
@@ -175,6 +177,11 @@ public partial class AnimatorController : Raymanimator
         UpdatePos();
         UpdatePriorityText();
         UpdateFlip();
+
+        framePreviewController.GenerateInitialFramePreviews(frameSelectSlider, thisAnim);
+
+        frameSelectSlider.value = 0;
+        currentFrame = thisAnim.frames[0];
 
         Camera.main.transform.position = new Vector3(thisAnim.frames[0].frameParts[0].xPos, thisAnim.frames[0].frameParts[0].yPos, -10);
     }

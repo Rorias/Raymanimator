@@ -107,10 +107,12 @@ public class FileSetting : Settings
             gifCamera.targetTexture = screenTexture;
             RenderTexture.active = screenTexture;
             gifCamera.Render();
+
             Texture2D renderedTexture = new Texture2D(xSize, ySize);
             renderedTexture.ReadPixels(new Rect(0, 0, xSize, ySize), 0, 0);
             RenderTexture.active = null;
             gifCamera.targetTexture = null;
+
             byte[] byteArray = renderedTexture.EncodeToPNG();
             imgColl.Add(new MagickImage(byteArray));
             imgColl[animFrames].AnimationDelay = 1;

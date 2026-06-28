@@ -3,8 +3,8 @@
   <AnimationName>Combination!</AnimationName>
   <FrameCount>126</FrameCount>
   <PartCount>7</PartCount>
-  <Xsize>64</Xsize>
-  <Ysize>64</Ysize>
+  <Xsize>80</Xsize>
+  <Ysize>77</Ysize>
   <UsedSpriteset>Rayman</UsedSpriteset>
   <Frames>
     <Frame ID="0">
