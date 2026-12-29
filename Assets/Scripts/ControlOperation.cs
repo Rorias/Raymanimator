@@ -33,7 +33,7 @@ public class ControlOperation : MonoBehaviour
 
     public static void RemoveOperation()
     {
-        if (operations.Peek() != null)
+        if (operations.Count > 0)
         {
             Operation op = operations.Pop();
             op.t.position = new Vector2(op.x, op.y);
