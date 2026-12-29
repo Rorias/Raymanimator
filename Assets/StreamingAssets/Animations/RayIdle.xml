@@ -1,0 +1,851 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Animation>
+  <AnimationName>RayIdle</AnimationName>
+  <FrameCount>14</FrameCount>
+  <PartCount>8</PartCount>
+  <Xsize>31</Xsize>
+  <Ysize>63</Ysize>
+  <UsedSpriteset>Rayman</UsedSpriteset>
+  <Frames>
+    <Frame ID="0">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.25</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.5625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1.0625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5.0625</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="1">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.25</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.5625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.5</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="2">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.1875</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.5</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-0.9375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>4.9375</Xpos>
+          <Ypos>-3.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="3">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.1875</Xpos>
+          <Ypos>-3.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.5</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-0.9375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>4.9375</Xpos>
+          <Ypos>-3.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="4">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.1875</Xpos>
+          <Ypos>-3.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.5625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.5</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5</Xpos>
+          <Ypos>-3.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="5">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.1875</Xpos>
+          <Ypos>-3.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.5625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.5</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="6">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.1875</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.5625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1.0625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5.0625</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="7">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.25</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1.125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5.125</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="8">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.3125</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1.125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5.125</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="9">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.3125</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.75</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1.1875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5.1875</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="10">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.375</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.75</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1.1875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5.1875</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="11">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.375</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1.125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5.1875</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="12">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.375</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1.125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5.125</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+    <Frame ID="13">
+      <Parts>
+        <Part ID="0">
+          <PartIndex>15</PartIndex>
+          <Xpos>4.3125</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="1">
+          <PartIndex>13</PartIndex>
+          <Xpos>4.0625</Xpos>
+          <Ypos>-4.3125</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="2">
+          <PartIndex>2</PartIndex>
+          <Xpos>4.625</Xpos>
+          <Ypos>-2.625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="3">
+          <PartIndex>22</PartIndex>
+          <Xpos>3.875</Xpos>
+          <Ypos>-1.5625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="4">
+          <PartIndex>111</PartIndex>
+          <Xpos>4.875</Xpos>
+          <Ypos>-4.4375</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="5">
+          <PartIndex>26</PartIndex>
+          <Xpos>3.9375</Xpos>
+          <Ypos>-1.0625</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="6">
+          <PartIndex>157</PartIndex>
+          <Xpos>3.5625</Xpos>
+          <Ypos>-5.125</Ypos>
+          <FlipX>true</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+        <Part ID="7">
+          <PartIndex>19</PartIndex>
+          <Xpos>5.0625</Xpos>
+          <Ypos>-3.6875</Ypos>
+          <FlipX>false</FlipX>
+          <FlipY>false</FlipY>
+        </Part>
+      </Parts>
+    </Frame>
+  </Frames>
+</Animation>

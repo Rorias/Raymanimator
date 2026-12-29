@@ -12,6 +12,9 @@ public class ResolutionSetting : Settings
 {
     public TMP_DropdownPlus resolutionDD;
 
+    private Dictionary<int, string> resOptions = new Dictionary<int, string>();
+    private Dictionary<int, int> resTranslation = new Dictionary<int, int>();
+
     protected override void Awake()
     {
         base.Awake();
@@ -36,15 +39,12 @@ public class ResolutionSetting : Settings
     {
         resolutionDD.ClearOptions();
 
-        Dictionary<int, string> resOptions = CreateResolutions();
-
+        resOptions = CreateResolutions();
         resolutionDD.AddOptions(resOptions.Values.ToList());
 
-        int i = 0;
         foreach (KeyValuePair<int, string> kvp in resOptions)
         {
-            resolutionDD.options[i].text = kvp.Value;
-            i++;
+            resolutionDD.options[kvp.Key].text = kvp.Value;
         }
 
         int option = settings.resNumber;
@@ -53,24 +53,23 @@ public class ResolutionSetting : Settings
             option = resOptions.FirstOrDefault(x => x.Value.StartsWith(Screen.currentResolution.width.ToString()) && x.Value.EndsWith(Screen.currentResolution.refreshRateRatio.ToString())).Key;
         }
 
-        settings.fullScreen = Screen.fullScreenMode == FullScreenMode.FullScreenWindow;
         resolutionDD.value = option;
     }
 
     public void SetResolution()
     {
+        settings.fullScreen = Screen.fullScreenMode == FullScreenMode.FullScreenWindow;
         settings.resNumber = resolutionDD.value;
 
         Screen.fullScreenMode = settings.fullScreen ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed;
-
-        Resolution[] resolutions = Screen.resolutions;
-        Dictionary<int, string> resOptions = CreateResolutions();
 
         foreach (KeyValuePair<int, string> kvp in resOptions)
         {
             if (kvp.Key == settings.resNumber)
             {
-                Screen.SetResolution(resolutions[kvp.Key].width, resolutions[kvp.Key].height, Screen.fullScreenMode, resolutions[kvp.Key].refreshRateRatio);
+                Resolution res = Screen.resolutions[resTranslation[kvp.Key]];
+                Debug.Log(res);
+                Screen.SetResolution(res.width, res.height, Screen.fullScreenMode, res.refreshRateRatio);
                 break;
             }
         }
@@ -84,14 +83,42 @@ public class ResolutionSetting : Settings
 
         Resolution[] resolutions = Screen.resolutions;
 
+        Debug.Log("Fullscreen res: " + Display.main.systemWidth + " width, " + Display.main.systemHeight + " height");
+
+        int gcd = GetGCD();
+
+        float fullScreenRatio = (float)Display.main.systemWidth / (float)Display.main.systemHeight;
+        int fullScreenWidthRatio = Display.main.systemWidth / gcd;
+        int fullScreenHeightRatio = Display.main.systemHeight / gcd;
+
+        Debug.Log("Fullscreen ratios: " + fullScreenRatio + " ratio, " + fullScreenWidthRatio + " width, " + fullScreenHeightRatio + " height");
+
+        int resIndex = 0;
         for (int i = 0; i < resolutions.Length; i++)
         {
-            if (resolutions[i].height % 9 == 0 && resolutions[i].width % 16 == 0 && Mathf.Approximately((float)resolutions[i].width / (float)resolutions[i].height, 1.777778f))
+            if (resolutions[i].height % fullScreenHeightRatio == 0 && resolutions[i].width % fullScreenWidthRatio == 0 && Mathf.Approximately((float)resolutions[i].width / (float)resolutions[i].height, fullScreenRatio))
             {
-                resOptions.Add(i, resolutions[i].width + "x" + resolutions[i].height + " : " + resolutions[i].refreshRateRatio.value);
+                resTranslation.Add(resIndex, i);
+                resOptions.Add(resIndex, resolutions[i].width + "x" + resolutions[i].height + " : " + resolutions[i].refreshRateRatio.value);
+                resIndex++;
             }
         }
 
         return resOptions;
+    }
+
+    private int GetGCD()
+    {
+        int biggest = Display.main.systemWidth > Display.main.systemHeight ? Display.main.systemWidth : Display.main.systemHeight;
+        int smallest = Display.main.systemWidth > Display.main.systemHeight ? Display.main.systemHeight : Display.main.systemWidth;
+        int remainder = biggest % smallest;
+        while (remainder > 0)
+        {
+            biggest = smallest;
+            smallest = remainder;
+            remainder = biggest % smallest;
+        }
+
+        return smallest;
     }
 }
