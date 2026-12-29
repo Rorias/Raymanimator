@@ -104,8 +104,8 @@ public class GameManager : MonoBehaviour
 
     public void LoadSettings()
     {
-        LoadInputs();
         LoadMappings();
+        LoadInputs();
     }
 
     private void LoadInputs()

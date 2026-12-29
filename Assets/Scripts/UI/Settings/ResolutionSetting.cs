@@ -96,7 +96,13 @@ public class ResolutionSetting : Settings
         int resIndex = 0;
         for (int i = 0; i < resolutions.Length; i++)
         {
-            if (resolutions[i].height % fullScreenHeightRatio == 0 && resolutions[i].width % fullScreenWidthRatio == 0 && Mathf.Approximately((float)resolutions[i].width / (float)resolutions[i].height, fullScreenRatio))
+            bool nativeResolution = resolutions[i].height % fullScreenHeightRatio == 0 && resolutions[i].width % fullScreenWidthRatio == 0 &&
+                Mathf.Approximately((float)resolutions[i].width / (float)resolutions[i].height, fullScreenRatio);
+            bool fhdResolution = resolutions[i].height % 9 == 0 && resolutions[i].width % 16 == 0 &&
+                Mathf.Approximately((float)resolutions[i].width / (float)resolutions[i].height, 1.777778f);
+            bool goldenResolution = resolutions[i].height % 10 == 0 && resolutions[i].width % 16 == 0 &&
+                Mathf.Approximately((float)resolutions[i].width / (float)resolutions[i].height, 1.6f);
+            if (nativeResolution || fhdResolution || goldenResolution)
             {
                 resTranslation.Add(resIndex, i);
                 resOptions.Add(resIndex, resolutions[i].width + "x" + resolutions[i].height + " : " + resolutions[i].refreshRateRatio.value);
