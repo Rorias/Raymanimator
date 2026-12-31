@@ -84,7 +84,7 @@ public class ThemeController : Raymanimator
 
         foreach (ButtonPlus b in buttons)
         {
-            if (b.colors.normalColor == Color.white)
+            if (b.colors.normalColor == Color.white && !b.CompareTag("SpriteButton"))
             {
                 if (b.GetComponent<Image>())
                 {

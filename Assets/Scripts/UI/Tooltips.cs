@@ -65,7 +65,7 @@ public class Tooltips : MonoBehaviour
     private const string NextFrame = "Load the next frame of the animation to edit.\n";
     private const string NextPreviousFrameExtended = "Can be especially useful for animations with 50+ frames.";
 
-    private const string ClearFrame = "Clears the current frame of all it's sprites.\n<b>You can press the delete key if you only want to delete the selected sprite.</b>\n";
+    private const string ClearFrame = "Clears the current frame of all its sprites.\n<b>You can press the delete key if you only want to delete the selected sprite.</b>\n";
     private const string ClearFrameExtended = "The positions of the sprites when they were set to none <b>don't change.</b>";
 
     private const string FrameSlider = "Select the frame of animation you want to edit.\n<b>You can also use '+' and '-' to change the current frame.</b>\n";

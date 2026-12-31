@@ -988,6 +988,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AddPartButton
       objectReference: {fileID: 0}
+    - target: {fileID: 1613872600387597274, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_TagString
+      value: SpriteButton
+      objectReference: {fileID: 0}
     - target: {fileID: 2499518126753712605, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Name
       value: AddPartButtonText
@@ -1029,9 +1033,25 @@ PrefabInstance:
       value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_fontSizeBase
       value: 24
       objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 129fe224cca4e5f4ab11784bb2cf8547, type: 3}
     - target: {fileID: 5306405877508178134, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -7084,6 +7104,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PreviousFrameButton
       objectReference: {fileID: 0}
+    - target: {fileID: 1613872600387597274, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_TagString
+      value: SpriteButton
+      objectReference: {fileID: 0}
     - target: {fileID: 2499518126753712605, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Name
       value: PreviousFrameButtonText
@@ -7120,6 +7144,22 @@ PrefabInstance:
       propertyPath: m_text
       value: <
       objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: d62f85745170c0d4591137f5435abb04, type: 3}
     - target: {fileID: 5306405877508178134, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -7619,6 +7659,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AddFrameButton
       objectReference: {fileID: 0}
+    - target: {fileID: 1613872600387597274, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_TagString
+      value: SpriteButton
+      objectReference: {fileID: 0}
     - target: {fileID: 2499518126753712605, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Name
       value: AddFrameButtonText
@@ -7660,13 +7704,29 @@ PrefabInstance:
       value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_fontSizeBase
       value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_VerticalAlignment
       value: 8192
       objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 129fe224cca4e5f4ab11784bb2cf8547, type: 3}
     - target: {fileID: 5306405877508178134, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -11285,6 +11345,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RemovePartButton
       objectReference: {fileID: 0}
+    - target: {fileID: 1613872600387597274, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_TagString
+      value: SpriteButton
+      objectReference: {fileID: 0}
     - target: {fileID: 2499518126753712605, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Name
       value: RemovePartButtonText
@@ -11326,13 +11390,29 @@ PrefabInstance:
       value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_fontSizeBase
       value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_VerticalAlignment
       value: 8192
       objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: ca72d06124709e041bb82f45f9738580, type: 3}
     - target: {fileID: 5306405877508178134, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -14450,9 +14530,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: NextFrameButton
       objectReference: {fileID: 0}
+    - target: {fileID: 1613872600387597274, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_TagString
+      value: SpriteButton
+      objectReference: {fileID: 0}
     - target: {fileID: 2499518126753712605, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Name
       value: NextFrameButtonText
+      objectReference: {fileID: 0}
+    - target: {fileID: 2499518126753712605, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3332195877595180260, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
@@ -14485,6 +14573,26 @@ PrefabInstance:
     - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_text
       value: '>'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 4e1b622a8aa202e4294fab61f2717b94, type: 3}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5306405877508178134, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Pivot.x
@@ -18515,6 +18623,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RemoveFrameButton
       objectReference: {fileID: 0}
+    - target: {fileID: 1613872600387597274, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_TagString
+      value: SpriteButton
+      objectReference: {fileID: 0}
     - target: {fileID: 2499518126753712605, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Name
       value: RemoveFrameButtonText
@@ -18560,13 +18672,29 @@ PrefabInstance:
       value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_fontSizeBase
       value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4332668107061398445, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_VerticalAlignment
       value: 8192
       objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5076208001915917664, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: ca72d06124709e041bb82f45f9738580, type: 3}
     - target: {fileID: 5306405877508178134, guid: 6b863b756be306e4fbdec68c3dcf9487, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
