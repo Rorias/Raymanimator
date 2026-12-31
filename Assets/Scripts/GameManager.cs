@@ -5,7 +5,10 @@ using System.Globalization;
 using System.IO;
 using System.Linq;
 
+using TMPro;
+
 using UnityEngine;
+using UnityEngine.Networking;
 using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
@@ -47,6 +50,7 @@ public class GameManager : MonoBehaviour
 
         SceneManager.sceneLoaded += FauxAwake;
 
+        StartCoroutine(ICompareVersion());
         LoadSettings();
 
         DontDestroyOnLoad(gameObject);
@@ -94,6 +98,29 @@ public class GameManager : MonoBehaviour
             }
 
             SaveInputs();
+        }
+    }
+
+    private IEnumerator ICompareVersion()
+    {
+        UnityWebRequest www = UnityWebRequest.Get("https://github.com/Rorias/Raymanimator/releases/tag/V" + Application.version);
+        yield return www.SendWebRequest();
+
+        if (www.result != UnityWebRequest.Result.Success)
+        {
+            Debug.Log(www.error);
+        }
+        else
+        {
+            if (!www.downloadHandler.text.Contains("Latest"))
+            {
+                string updateText = " This is an older version of the Raymanimator.\n Go to github.com/Rorias/Raymanimator/releases\n for the latest version.";
+                Debug.Log(updateText);
+                if (GameObject.Find("Update notice") != null)
+                {
+                    GameObject.Find("Update notice").GetComponent<TMP_Text>().text = updateText;
+                }
+            }
         }
     }
 
