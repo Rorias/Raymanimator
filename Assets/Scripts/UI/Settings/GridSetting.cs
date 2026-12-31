@@ -18,6 +18,8 @@ public class GridSetting : Settings
     public TMP_InputField gridLODIF;
     public TMP_InputField gridXsizeIF;
     public TMP_InputField gridYsizeIF;
+    public TMP_InputField gridXOffsetIF;
+    public TMP_InputField gridYOffsetIF;
     public ColorSlider gridOpacity;
 
     private Animation thisAnim;
@@ -32,6 +34,8 @@ public class GridSetting : Settings
         gridLODIF.onEndEdit.AddListener(delegate { SetGridLOD(); });
         gridXsizeIF.onEndEdit.AddListener(delegate { SetGridXsize(); });
         gridYsizeIF.onEndEdit.AddListener(delegate { SetGridYsize(); });
+        gridXOffsetIF.onEndEdit.AddListener(delegate { SetGridOffsetX(); });
+        gridYOffsetIF.onEndEdit.AddListener(delegate { SetGridOffsetY(); });
         gridToggle.onValueChanged.AddListener(delegate { GridState(); });
         gridOpacity.UpdateAlpha += SetOpacity;
         gridOpacity.SetAlpha += SaveColor;
@@ -42,7 +46,7 @@ public class GridSetting : Settings
 
     protected void Start()
     {
-        if(thisAnim == null)
+        if (thisAnim == null)
         {
             DebugHelper.Log("No proper animation was loaded during initiatization.", DebugHelper.Severity.critical);
             Debug.Log("No proper animation was loaded during initiatization.");
@@ -58,6 +62,8 @@ public class GridSetting : Settings
     {
         gridXsizeIF.text = thisAnim.gridSizeX.ToString();
         gridYsizeIF.text = thisAnim.gridSizeY.ToString();
+        gridXOffsetIF.text = thisAnim.gridOffsetX.ToString();
+        gridYOffsetIF.text = thisAnim.gridOffsetY.ToString();
 
         if (gridLODIF != null)
         {
@@ -69,9 +75,18 @@ public class GridSetting : Settings
     {
         if (grid != null)
         {
+            grid.position = new Vector2(thisAnim.gridOffsetX / 32f, thisAnim.gridOffsetY / 32f);
             grid.localScale = new Vector2(thisAnim.gridSizeX / 16f, thisAnim.gridSizeY / 16f);
             gridMaterial.mainTextureScale = new Vector2(thisAnim.gridSizeX / gridDetail, thisAnim.gridSizeY / gridDetail);
         }
+    }
+
+    public void SetGridLOD() // Level of Detail
+    {
+        float gridLOD = gameManager.ParseToSingle(gridLODIF.text);
+        gridDetail = Mathf.Min(Mathf.Max(gridLOD, 1), 8);
+        gridLODIF.text = gameManager.ParseToString(gridDetail);
+        SetGrid();
     }
 
     public void SetGridXsize()
@@ -90,11 +105,19 @@ public class GridSetting : Settings
         SetGrid();
     }
 
-    public void SetGridLOD() // Level of Detail
+    public void SetGridOffsetX()
     {
-        float gridLOD = gameManager.ParseToSingle(gridLODIF.text);
-        gridDetail = Mathf.Min(Mathf.Max(gridLOD, 1), 8);
-        gridLODIF.text = gameManager.ParseToString(gridDetail);
+        int.TryParse(gridXOffsetIF.text, out int conv);
+        thisAnim.gridOffsetX = Mathf.Min(Mathf.Max(conv, -2047), 2047);
+        gridXOffsetIF.text = thisAnim.gridOffsetX.ToString();
+        SetGrid();
+    }
+
+    public void SetGridOffsetY()
+    {
+        int.TryParse(gridYOffsetIF.text, out int conv);
+        thisAnim.gridOffsetY = Mathf.Min(Mathf.Max(conv, -2047), 2047);
+        gridYOffsetIF.text = thisAnim.gridOffsetY.ToString();
         SetGrid();
     }
 

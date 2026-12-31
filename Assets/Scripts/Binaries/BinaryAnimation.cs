@@ -227,6 +227,8 @@ public sealed class BinaryAnimation
         rayman1Anim.maxPartCount = binaryAnim.LayersCount;
         rayman1Anim.gridSizeX = binaryAnim.Frames[0].Width;
         rayman1Anim.gridSizeY = binaryAnim.Frames[0].Height;
+        rayman1Anim.gridOffsetX = binaryAnim.Frames[0].Width * 2;
+        rayman1Anim.gridOffsetY = -binaryAnim.Frames[0].Height * 2;
         rayman1Anim.usedSpriteset = _spriteset;
         rayman1Anim.binaryAnimationIndex = _animIndex;
         float pixelSize = _map == null ? 16f : _map.PixelSize;

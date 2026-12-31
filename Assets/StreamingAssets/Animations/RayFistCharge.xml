@@ -5,6 +5,8 @@
   <PartCount>8</PartCount>
   <Xsize>56</Xsize>
   <Ysize>59</Ysize>
+  <Xoffset>170</Xoffset>
+  <Yoffset>-101</Yoffset>
   <UsedSpriteset>Rayman</UsedSpriteset>
   <Frames>
     <Frame ID="0">

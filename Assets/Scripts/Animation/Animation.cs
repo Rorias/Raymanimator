@@ -16,6 +16,8 @@ public class Animation
     public int maxPartCount { get; set; }
     public int gridSizeX { get; set; }
     public int gridSizeY { get; set; }
+    public int gridOffsetX { get; set; }
+    public int gridOffsetY { get; set; }
     public string usedSpriteset { get; set; }
     public int binaryAnimationIndex { get; set; } = -1;
     public int binaryPaletteIndex { get; set; } = -1;
@@ -31,6 +33,8 @@ public class Animation
     private const string xPartCount = "PartCount";
     private const string xXSize = "Xsize";
     private const string xYSize = "Ysize";
+    private const string xXOffset = "Xoffset";
+    private const string xYOffset = "Yoffset";
     private const string xUsedSpriteset = "UsedSpriteset";
     private const string xFrames = "Frames";
 
@@ -57,6 +61,8 @@ public class Animation
         xanimation.Add(new XElement(xPartCount, maxPartCount));
         xanimation.Add(new XElement(xXSize, gridSizeX));
         xanimation.Add(new XElement(xYSize, gridSizeY));
+        xanimation.Add(new XElement(xXOffset, gridOffsetX));
+        xanimation.Add(new XElement(xYOffset, gridOffsetY));
         xanimation.Add(new XElement(xUsedSpriteset, usedSpriteset));
 
         XElement xframes = new XElement(xFrames);
@@ -116,7 +122,7 @@ public class Animation
         if (_model.XPathSelectElement("./" + xXSize) != null)
         {
             int loadedGridSizeX = Convert.ToInt32(_model.XPathSelectElement("./" + xXSize).Value);
-            gridSizeX = Mathf.Min(Mathf.Max(loadedGridSizeX, 1), 2047);
+            gridSizeX = Mathf.Min(Mathf.Max(loadedGridSizeX, 1), 4095);
         }
         else
         {
@@ -127,12 +133,34 @@ public class Animation
         if (_model.XPathSelectElement("./" + xYSize) != null)
         {
             int loadedGridSizeY = Convert.ToInt32(_model.XPathSelectElement("./" + xYSize).Value);
-            gridSizeY = Mathf.Min(Mathf.Max(loadedGridSizeY, 1), 2047);
+            gridSizeY = Mathf.Min(Mathf.Max(loadedGridSizeY, 1), 4095);
         }
         else
         {
             Debug.Log("YSize does not exist. Set to 1.");
             gridSizeY = 1;
+        }
+
+        if (_model.XPathSelectElement("./" + xXOffset) != null)
+        {
+            int loadedGridXOffset = Convert.ToInt32(_model.XPathSelectElement("./" + xXOffset).Value);
+            gridOffsetX = Mathf.Min(Mathf.Max(loadedGridXOffset, -2047), 2047);
+        }
+        else
+        {
+            Debug.Log("Grid X Offset does not exist. Set to 0.");
+            gridOffsetX = 0;
+        }
+
+        if (_model.XPathSelectElement("./" + xYOffset) != null)
+        {
+            int loadedGridYOffset = Convert.ToInt32(_model.XPathSelectElement("./" + xYOffset).Value);
+            gridOffsetY = Mathf.Min(Mathf.Max(loadedGridYOffset, -2047), 2047);
+        }
+        else
+        {
+            Debug.Log("Grid Y Offset does not exist. Set to 0.");
+            gridOffsetY = 0;
         }
 
         if (_model.XPathSelectElement("./" + xUsedSpriteset) != null)
