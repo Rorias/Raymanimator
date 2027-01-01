@@ -91,6 +91,8 @@ public partial class AnimatorController : Raymanimator
         allButtons = FindObjectsOfType<ButtonPlus>();
         allToggles = FindObjectsOfType<Toggle>();
 
+        thisAnim = gameManager.currentAnimation;
+
         partSelectText = GameObject.Find("CurrentPart").GetComponent<TMP_Text>();
         partSelectSlider.onValueChanged.AddListener(delegate { ChangeSelectedPart(); });
 
@@ -111,8 +113,6 @@ public partial class AnimatorController : Raymanimator
         xPosIF.onEndEdit.AddListener(delegate { SetXPos(); });
         yPosIF.onEndEdit.AddListener(delegate { SetYPos(); });
         priorityIF.onEndEdit.AddListener(delegate { SetPriority(); });
-
-        thisAnim = gameManager.currentAnimation;
     }
 
     private void Start()

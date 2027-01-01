@@ -485,9 +485,12 @@ public sealed class InputManager
         }
 
         List<Key> keys = Inputs[_set].FindAll(x => x.type == KeyType.Keyboard);
-        for (int i = 0; i < _get.Length; i++)
+        if (keys.Count > 0)
         {
-            keys[i].code = _get[i];
+            for (int i = 0; i < _get.Length; i++)
+            {
+                keys[i].code = _get[i];
+            }
         }
     }
 

@@ -70,7 +70,13 @@ public class ConsoleGUIDebug : MonoBehaviour
         if (active) //Do not display in editor (use #if !UNITY_EDITOR to also disable the rest)
         {
             GUI.skin.textArea.fontSize = fontSize;
-            myLog = GUI.TextArea(new Rect(Screen.width / 20f, Screen.height / 20f, Screen.width - (Screen.width / 20f), Screen.height - (Screen.height / 20f)), myLog);
+            Rect consolePos = new Rect(Screen.width / 20f, Screen.height / 20f, Screen.width - (Screen.width / 20f), Screen.height - (Screen.height / 20f));
+            Rect buttonPos = new Rect(Screen.width - 60, Screen.height / 20f - 30, 60, 30);
+            myLog = GUI.TextArea(consolePos, myLog);
+            if(GUI.Button(buttonPos, "copy"))
+            {
+                GUIUtility.systemCopyBuffer = myLog;
+            }
         }
     }
 }

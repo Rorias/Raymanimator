@@ -10,6 +10,7 @@ using UnityEngine.UI;
 
 public class ResolutionSetting : Settings
 {
+    public Toggle fullscreenToggle;
     public TMP_DropdownPlus resolutionDD;
 
     private Dictionary<int, string> resOptions = new Dictionary<int, string>();
@@ -20,11 +21,26 @@ public class ResolutionSetting : Settings
         base.Awake();
 
         resolutionDD.onValueChanged.AddListener(delegate { SetResolution(); });
+        fullscreenToggle.onValueChanged.AddListener((_state) => StartCoroutine(ISetFullscreen(_state)));
     }
 
     private void Start()
     {
+        LoadFullscreenSettings();
         LoadResSettings();
+    }
+
+    public void LoadFullscreenSettings()
+    {
+        fullscreenToggle.isOn = settings.fullScreen;
+    }
+
+    public IEnumerator ISetFullscreen(bool _state)
+    {
+        Screen.fullScreenMode = _state ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed;
+        settings.fullScreen = _state;
+        yield return null;
+        SetResolution();
     }
 
     private void Update()
@@ -58,10 +74,7 @@ public class ResolutionSetting : Settings
 
     public void SetResolution()
     {
-        settings.fullScreen = Screen.fullScreenMode == FullScreenMode.FullScreenWindow;
         settings.resNumber = resolutionDD.value;
-
-        Screen.fullScreenMode = settings.fullScreen ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed;
 
         foreach (KeyValuePair<int, string> kvp in resOptions)
         {

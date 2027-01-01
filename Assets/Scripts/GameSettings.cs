@@ -52,7 +52,7 @@ public sealed class GameSettings
     public KeyCode @return;
 
     public bool fullScreen { get { return fs; } set { fs = value; } }
-    [SerializeField] private bool fs = false;
+    [SerializeField] private bool fs = true;
     public bool tooltipsOn { get { return tt; } set { tt = value; } }
     [SerializeField] private bool tt = true;
     public bool previousGhostOn { get { return pg; } set { pg = value; } }
