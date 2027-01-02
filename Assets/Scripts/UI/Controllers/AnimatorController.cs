@@ -382,7 +382,7 @@ public partial class AnimatorController : Raymanimator
         gamePart.sr.transform.position = new Vector3(thisAnim.frames[0].frameParts[_part].xPos, thisAnim.frames[0].frameParts[_part].yPos, 0);
         gamePart.sr.flipX = thisAnim.frames[0].frameParts[_part].flipX;
         gamePart.sr.flipY = thisAnim.frames[0].frameParts[_part].flipY;
-        if (thisAnim.frames[0].frameParts[_part].partIndex != -1)
+        if (thisAnim.frames[0].frameParts[_part].partIndex != -1 && thisAnim.frames[0].frameParts[_part].part != null)
         {
             gamePart.sr.sprite = CreateSpriteWithPivot(thisAnim.frames[0].frameParts[_part].part, new Vector2(Convert.ToInt32(gamePart.sr.flipX), Convert.ToInt32(!gamePart.sr.flipY)));
         }
@@ -654,7 +654,7 @@ public partial class AnimatorController : Raymanimator
 
             gameParts[i].sr.flipX = thisAnim.frames[frameId].frameParts[i].flipX;
             gameParts[i].sr.flipY = thisAnim.frames[frameId].frameParts[i].flipY;
-            if (thisAnim.frames[frameId].frameParts[i].partIndex != -1)
+            if (thisAnim.frames[frameId].frameParts[i].partIndex != -1 && thisAnim.frames[frameId].frameParts[i].part != null)
             {
                 gameParts[i].sr.sprite = CreateSpriteWithPivot(thisAnim.frames[frameId].frameParts[i].part, new Vector2(Convert.ToInt32(gameParts[i].sr.flipX), Convert.ToInt32(!gameParts[i].sr.flipY)));
             }

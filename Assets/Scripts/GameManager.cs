@@ -61,6 +61,8 @@ public class GameManager : MonoBehaviour
 
     private GameSettings gameSettings;
     private InputManager input;
+    private TMP_Text updateNotice;
+    private int selectedLink = -1;
 
     [NonSerialized] public List<Mapping> mappings = new List<Mapping>();
     [NonSerialized] public Dictionary<int, Sprite> spritesetImages = new Dictionary<int, Sprite>();
@@ -106,27 +108,69 @@ public class GameManager : MonoBehaviour
         UnityWebRequest www = UnityWebRequest.Get("https://github.com/Rorias/Raymanimator/releases/tag/V" + Application.version);
         yield return www.SendWebRequest();
 
-        if (www.result != UnityWebRequest.Result.Success)
+        while (www.result != UnityWebRequest.Result.Success)
         {
             Debug.Log(www.error);
+            yield return new WaitForSecondsRealtime(1);
+            yield return ICompareVersion();
         }
-        else
+
+        if (!www.downloadHandler.text.Contains("Latest"))
         {
-            if (!www.downloadHandler.text.Contains("Latest"))
+            string updateText = " This is an older version of the Raymanimator.\n " +
+                "Click <link=\"GithubID\"><font=\"FS Blue\">here</font></link> for the latest version.";
+            Debug.Log(updateText);
+
+            if (GameObject.Find("Update notice") != null)
             {
-                string updateText = " This is an older version of the Raymanimator.\n Go to github.com/Rorias/Raymanimator/releases\n for the latest version.";
-                Debug.Log(updateText);
-                if (GameObject.Find("Update notice") != null)
-                {
-                    GameObject.Find("Update notice").GetComponent<TMP_Text>().text = updateText;
-                }
+                updateNotice = GameObject.Find("Update notice").GetComponent<TMP_Text>();
+                updateNotice.text = updateText;
             }
         }
+
+        www.Dispose();
     }
 
     private void Update()
     {
         input.UpdateAxis();
+    }
+
+    private void LateUpdate()
+    {
+        if (Input.GetKeyDown(KeyCode.Mouse0) || Input.GetKeyUp(KeyCode.Mouse0))
+        {
+            if (updateNotice == null)
+            {
+                return;
+            }
+
+            int linkIndex = TMP_TextUtilities.FindIntersectingLink(updateNotice, Input.mousePosition, null);
+
+            // Clear previous link selection if one existed.
+            if ((linkIndex == -1 && selectedLink != -1) || linkIndex != selectedLink)
+            {
+                selectedLink = -1;
+            }
+
+            // Handle new Link selection.
+            if (linkIndex != -1 && linkIndex != selectedLink)
+            {
+                selectedLink = linkIndex;
+
+                TMP_LinkInfo linkInfo = updateNotice.textInfo.linkInfo[linkIndex];
+
+                Vector3 worldPointInRectangle;
+                RectTransformUtility.ScreenPointToWorldPointInRectangle(updateNotice.rectTransform, Input.mousePosition, null, out worldPointInRectangle);
+
+                switch (linkInfo.GetLinkID())
+                {
+                    case "GithubID":
+                        Application.OpenURL("https://github.com/Rorias/Raymanimator/releases");
+                        break;
+                }
+            }
+        }
     }
 
     public void LoadSettings()
